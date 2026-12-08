@@ -1,0 +1,6 @@
+# Mejía Luna Abogados
+# Se permite el rastreo a buscadores y asistentes de IA (Google, Bing, ChatGPT, Claude, Perplexity, Gemini).
+User-agent: *
+Allow: /
+
+Sitemap: https://mejialuna.mx/sitemap.xml
