@@ -173,9 +173,9 @@
     <!-- HERO -->
     <section class="hero hero--shorter" aria-labelledby="hero-heading">
       <div class="hero__video-bg">
-        <video autoplay muted loop playsinline>
-          <source src="/assets/videos/hero-equipo.mp4" type="video/mp4">
-          <source src="/assets/videos/hero2.mp4" type="video/mp4">
+        <video data-hero preload="none" poster="/assets/videos/posters/hero-equipo.jpg" autoplay muted loop playsinline>
+          <source data-src="/assets/videos/hero-equipo.mp4" type="video/mp4">
+          <source data-src="/assets/videos/hero2.mp4" type="video/mp4">
         </video>
       </div>
       <div class="hero__overlay"></div>
@@ -204,7 +204,7 @@
         <div class="equipo__grid-2">
           <!-- Rodrigo -->
           <article class="attorney-card reveal">
-            <img src="/assets/images/rodrigo.jpg" alt="Rodrigo Mejía Luna" class="attorney-card__photo">
+            <img loading="lazy" src="/assets/images/rodrigo.jpg" alt="Rodrigo Mejía Luna" class="attorney-card__photo">
             <h2 class="attorney-card__name">Rodrigo Mejía Luna</h2>
             <p class="attorney-card__title">Founding Partner</p>
             <p class="attorney-card__bio">
@@ -372,5 +372,6 @@
 <script>
 (function(){var d='mejialuna'+'.'+'mx';document.querySelectorAll('[data-mail]').forEach(function(a){var u=a.getAttribute('data-mail');if(!u||u==='1')u='r';a.href='mailto:'+u+'@'+d;});})();
 </script>
+  <script src="/assets/site.js?v=19" defer></script>
 </body>
 </html>
