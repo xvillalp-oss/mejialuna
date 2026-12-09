@@ -100,9 +100,9 @@
     <!-- HERO -->
     <section class="hero hero--shorter" aria-labelledby="hero-heading">
       <div class="hero__video-bg">
-        <video autoplay muted loop playsinline>
-          <source src="/assets/videos/hero-firma.mp4" type="video/mp4">
-          <source src="/assets/videos/hero2.mp4" type="video/mp4">
+        <video data-hero preload="none" poster="/assets/videos/posters/hero-firma.jpg" autoplay muted loop playsinline>
+          <source data-src="/assets/videos/hero-firma.mp4" type="video/mp4">
+          <source data-src="/assets/videos/hero2.mp4" type="video/mp4">
         </video>
       </div>
       <div class="hero__overlay"></div>
@@ -414,5 +414,6 @@
 <script>
 (function(){var p=['r','mejialuna','mx'];var e=p[0]+'@'+p[1]+'.'+p[2];document.querySelectorAll('[data-mail]').forEach(function(a){a.href='mailto:'+e;});})();
 </script>
+  <script src="/assets/site.js?v=19" defer></script>
 </body>
 </html>
