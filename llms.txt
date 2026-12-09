@@ -12,6 +12,7 @@ Datos clave:
 
 ## Áreas de práctica
 
+- [Cobranza judicial y extrajudicial a empresas](https://mejialuna.mx/cobranza/): recuperación de adeudos de clientes que no pagan; requerimiento extrajudicial, embargo precautorio, juicio ejecutivo y oral mercantil, y vía penal cuando hubo engaño. Incluye qué vía procede según los documentos, plazos y preguntas frecuentes.
 - [Litigio mercantil y cobro de adeudos](https://mejialuna.mx/litigio-mercantil/): juicio ejecutivo mercantil con base en pagarés y otros títulos de crédito, juicio oral mercantil (facturas, contratos, transferencias), embargo precautorio de cuentas, inmuebles y mercancía, medios preparatorios a juicio, amparo mercantil y ejecución de sentencias.
 - [Litigio penal](https://mejialuna.mx/litigio-penal/): defensa de personas físicas y morales imputadas y representación de víctimas de delitos patrimoniales y financieros, en fuero federal y local.
 

@@ -128,4 +128,9 @@
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/privacy-notice/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/aviso-de-privacidad/" />
   </url>
+  <url>
+    <loc>https://mejialuna.mx/cobranza/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>1.0</priority>
+  </url>
 </urlset>
