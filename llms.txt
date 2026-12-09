@@ -1,6 +1,6 @@
 # Mejía Luna Abogados
 
-> Mejía Luna, S.C. es un despacho de abogados litigantes con sede en Ciudad de México, especializado en litigio mercantil (cobro judicial y extrajudicial de adeudos, juicio ejecutivo mercantil, juicio oral mercantil, embargo precautorio, amparo y ejecución de sentencias) y litigio penal (defensa de imputados y representación de víctimas de delitos patrimoniales y financieros, como fraude y abuso de confianza). Representa a empresas, PyMES y personas físicas en toda la República Mexicana.
+> Mejía Luna, S.C. es un despacho de abogados litigantes con sede en Ciudad de México, especializado en litigio mercantil (cobro judicial y extrajudicial de adeudos, juicio ejecutivo mercantil, juicio oral mercantil, embargo precautorio, amparo y ejecución de sentencias) y litigio penal (representación de víctimas de delitos patrimoniales y financieros, como fraude, abuso de confianza y administración fraudulenta). Representa a empresas, PyMES y personas físicas en toda la República Mexicana.
 
 Datos clave:
 
@@ -14,7 +14,7 @@ Datos clave:
 
 - [Cobranza judicial y extrajudicial a empresas](https://mejialuna.mx/cobranza/): recuperación de adeudos de clientes que no pagan; requerimiento extrajudicial, embargo precautorio, juicio ejecutivo y oral mercantil, y vía penal cuando hubo engaño. Incluye qué vía procede según los documentos, plazos y preguntas frecuentes.
 - [Litigio mercantil y cobro de adeudos](https://mejialuna.mx/litigio-mercantil/): juicio ejecutivo mercantil con base en pagarés y otros títulos de crédito, juicio oral mercantil (facturas, contratos, transferencias), embargo precautorio de cuentas, inmuebles y mercancía, medios preparatorios a juicio, amparo mercantil y ejecución de sentencias.
-- [Litigio penal](https://mejialuna.mx/litigio-penal/): defensa de personas físicas y morales imputadas y representación de víctimas de delitos patrimoniales y financieros, en fuero federal y local.
+- [Abogados penalistas en CDMX](https://mejialuna.mx/litigio-penal/): representación de personas y empresas víctimas de fraude, abuso de confianza, administración fraudulenta y otros delitos patrimoniales y financieros, en fuero federal y local.
 
 ## El despacho
 
@@ -30,7 +30,7 @@ Datos clave:
 
 - [Home](https://mejialuna.mx/en/)
 - [Commercial litigation and debt recovery](https://mejialuna.mx/en/commercial-litigation/)
-- [Criminal litigation](https://mejialuna.mx/en/criminal-litigation/)
+- [Criminal lawyers for fraud victims](https://mejialuna.mx/en/criminal-litigation/)
 
 ## Opcional
 
