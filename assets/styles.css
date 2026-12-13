@@ -193,6 +193,13 @@ img { display: block; max-width: 100%; }
   text-transform: uppercase; color: rgba(255,255,255,.75);
 }
 .nav__mobile a:hover { color: var(--gold); }
+.nav__mobile-label {
+  margin: 0; padding: 18px clamp(20px,4vw,60px) 6px;
+  font-size: 10px; font-weight: 600; letter-spacing: 0.2em;
+  text-transform: uppercase; color: var(--gold);
+}
+.nav__mobile a.nav__mobile-sub { padding-left: calc(clamp(20px,4vw,60px) + 18px); color: rgba(255,255,255,.6); }
+.nav__mobile a.nav__mobile-sub:hover { color: var(--gold); }
 .nav__mobile-cta {
   margin: 12px clamp(20px,4vw,60px) 4px;
   display: inline-flex; align-items: center; justify-content: center;
