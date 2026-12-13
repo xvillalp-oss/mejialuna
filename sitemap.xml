@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://mejialuna.mx/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/" />
@@ -44,7 +44,7 @@
   </url>
   <url>
     <loc>https://mejialuna.mx/equipo/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/equipo/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/our-team/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/equipo/" />
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://mejialuna.mx/la-firma/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/la-firma/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/our-firm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/la-firma/" />
@@ -72,14 +72,14 @@
   </url>
   <url>
     <loc>https://mejialuna.mx/contacto/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/contacto/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/contact/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/contacto/" />
   </url>
   <url>
     <loc>https://mejialuna.mx/en/contact/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/contacto/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/contact/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/contacto/" />
@@ -100,14 +100,14 @@
   </url>
   <url>
     <loc>https://mejialuna.mx/aviso-de-privacidad/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/aviso-de-privacidad/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/privacy-notice/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/aviso-de-privacidad/" />
   </url>
   <url>
     <loc>https://mejialuna.mx/en/privacy-notice/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/aviso-de-privacidad/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/privacy-notice/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/aviso-de-privacidad/" />
@@ -118,10 +118,10 @@
   </url>
   <url>
     <loc>https://mejialuna.mx/embargo-precautorio/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://mejialuna.mx/juicio-ejecutivo-mercantil/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
