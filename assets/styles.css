@@ -1083,3 +1083,22 @@ img { display: block; max-width: 100%; }
   .valor-item { grid-template-columns: 1fr; gap: 8px; }
   .valor-item__num { font-size: 11px; }
 }
+
+/* Aviso de cookies */
+.cookie-banner {
+  position: fixed; left: 16px; right: 16px; bottom: 16px; z-index: 9999;
+  max-width: 720px; margin: 0 auto;
+  display: flex; gap: 16px 24px; align-items: center; flex-wrap: wrap;
+  background: rgba(18,19,21,.97); border: 1px solid rgba(205,184,122,.35);
+  padding: 16px 20px; box-shadow: 0 10px 30px rgba(0,0,0,.35);
+}
+.cookie-banner__text { flex: 1 1 320px; margin: 0; font-size: 13px; line-height: 1.6; color: rgba(255,255,255,.82); }
+.cookie-banner__text a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+.cookie-banner__actions { display: flex; gap: 10px; }
+.cookie-banner__btn {
+  font: 600 11px/1 var(--font-sans); letter-spacing: .14em; text-transform: uppercase;
+  padding: 12px 20px; cursor: pointer; background: transparent;
+  color: var(--white); border: 1px solid rgba(205,184,122,.6);
+}
+.cookie-banner__btn:hover, .cookie-banner__btn:focus-visible { background: var(--gold); color: var(--dark); border-color: var(--gold); }
+.footer__cookies { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
