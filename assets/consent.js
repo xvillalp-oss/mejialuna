@@ -1,10 +1,13 @@
 /* Aviso de cookies con Aceptar y Rechazar.
    Microsoft Clarity se carga en todas las visitas. Sin aceptación funciona sin cookies
    (cada página cuenta como una sesión aparte); al aceptar, usa sus cookies normales.
+   HubSpot (seguimiento e Intención de compra) también se carga siempre, sin su propio banner:
+   sin aceptación cuenta visitas de forma anónima; al aceptar, usa cookies y su IP para identificar la empresa.
    La decisión se guarda en localStorage y se puede cambiar desde "Preferencias de cookies" en el pie. */
 (function () {
   var KEY = 'ml_cookie_consent';            // 'granted' | 'denied'
   var CLARITY_ID = 'zpf521yhf1';
+  var HUBSPOT_ID = '50779185';
   var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
   var T = en ? {
     text: 'We use cookies to improve your experience. You can accept or reject them and change your choice at any time from the page footer.',
@@ -23,8 +26,12 @@
   function save(v) {
     try { localStorage.setItem(KEY, v); localStorage.removeItem('ml_cookies_ok'); } catch (e) {}
   }
-  function signal(v) {
+  function signal(v, prev) {
+    var ok = v === 'granted';
     window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: v });
+    window._hsp = window._hsp || [];
+    if (prev === 'granted' && !ok) window._hsp.push(['revokeCookieConsent']);
+    window._hsp.push(['setHubSpotConsent', { analytics: ok, functionality: ok, advertisement: false }]);
   }
 
   // Clarity: se carga siempre y recibe de inmediato la decisión guardada (o "denied" si no hay).
@@ -35,11 +42,21 @@
   })(window, document, 'clarity', 'script', CLARITY_ID);
   signal(read() || 'denied');
 
+  // HubSpot: nuestro aviso sustituye al banner de HubSpot; la decisión ya quedó en _hsp antes de cargar.
+  window.disableHubSpotCookieBanner = true;
+  (function (d) {
+    if (d.getElementById('hs-script-loader')) return;
+    var t = d.createElement('script');
+    t.id = 'hs-script-loader'; t.async = true; t.defer = true;
+    t.src = 'https://js-na1.hs-scripts.com/' + HUBSPOT_ID + '.js';
+    d.body.appendChild(t);
+  })(document);
+
   var banner = null;
   function choose(v) {
     var prev = read();
     save(v);
-    if (v !== prev) signal(v);
+    if (v !== prev) signal(v, prev);
     if (banner) { banner.remove(); banner = null; }
   }
 
