@@ -25,105 +25,105 @@
 
   <!-- Schema: Service, FAQPage, BreadcrumbList -->
   <script type="application/ld+json">
-[
-  {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    "serviceType": "Cobranza judicial y extrajudicial",
-    "name": "Cobranza judicial y extrajudicial para empresas",
-    "provider": {
-      "@type": "LegalService",
-      "name": "Mejía Luna Abogados",
-      "url": "https://mejialuna.mx"
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "serviceType": "Cobranza judicial y extrajudicial",
+      "name": "Cobranza judicial y extrajudicial para empresas",
+      "provider": {
+        "@type": "LegalService",
+        "name": "Mejía Luna Abogados",
+        "url": "https://mejialuna.mx"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "México"
+      },
+      "description": "Recuperación de adeudos para empresas: requerimiento extrajudicial, embargo precautorio, juicio ejecutivo mercantil, juicio oral mercantil y vía penal en casos de engaño.",
+      "url": "https://mejialuna.mx/cobranza/"
     },
-    "areaServed": {
-      "@type": "Country",
-      "name": "México"
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Cuánto cobra un abogado por cobrar una deuda?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hay cinco esquemas comunes: por hora, cuota fija por asunto, anticipo más porcentaje de éxito (en el mercado suele ser un anticipo de 5% a 10% del adeudo y 20% a 25% de lo recuperado), solo porcentaje de éxito y suscripción mensual. En Mejía Luna trabajamos con una suscripción mensual que usted puede pausar o cancelar, y le presentamos el costo completo antes de iniciar. Solicite su cotización en Contacto. Con cualquier despacho, pregunte qué gastos no incluye el honorario: notificaciones, corresponsales, peritos y copias."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Puedo cobrar una deuda si no tengo contrato firmado?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Sin contrato ni pagaré, la vía normal es el juicio oral mercantil. Las facturas por sí solas son un indicio de la relación comercial, así que conviene acompañarlas con órdenes de compra, evidencias de entrega, correos y conversaciones de WhatsApp donde el cliente reconozca el saldo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto tiempo tengo para cobrar un pagaré?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Para cobrarlo por la vía ejecutiva mercantil, que permite embargar desde el inicio, tiene 3 años desde su vencimiento. Después de ese plazo todavía puede haber otras vías mercantiles, pero son más lentas y ya no tienen el embargo inmediato. No espere a acercarse al límite."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Se puede embargar al deudor antes del juicio?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, con un embargo precautorio. Permite congelar cuentas bancarias, inventario, inmuebles y cuentas por cobrar del deudor antes de que termine el juicio, sin avisarle. El juez pide probar la deuda con documentos y que usted exhiba una garantía de aproximadamente el 5% del adeudo, que solo se recupera si gana el juicio."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué diferencia hay entre un despacho de cobranza y un abogado litigante?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Muchos despachos de cobranza solo hacen gestión extrajudicial: llamadas, cartas y visitas. Otros solo hacen cobranza judicial. En Mejía Luna combinamos ambas para que usted recupere su dinero lo antes posible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué pasa si mi deudor está en otro Estado de la República?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "El juicio se lleva donde lo indique la cláusula de jurisdicción de su contrato o, si no la hay, donde corresponda conforme al Código de Comercio, normalmente el domicilio del deudor. No necesita contratar un abogado en ese estado: litigamos desde la Ciudad de México con apoyo de corresponsales locales."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Debo aceptar un abono parcial del deudor?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, nunca rechace un pago. Recibir un abono no le quita derechos y además funciona como reconocimiento del adeudo. Documente a qué facturas se aplica y no detenga las acciones legales hasta que el capital esté liquidado."
+          }
+        }
+      ]
     },
-    "description": "Recuperación de adeudos para empresas: requerimiento extrajudicial, embargo precautorio, juicio ejecutivo mercantil, juicio oral mercantil y vía penal en casos de engaño.",
-    "url": "https://mejialuna.mx/cobranza/"
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    "mainEntity": [
-      {
-        "@type": "Question",
-        "name": "¿Cuánto cobra un abogado por cobrar una deuda?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Hay cinco esquemas comunes: por hora, cuota fija por asunto, anticipo más porcentaje de éxito (en el mercado suele ser un anticipo de 5% a 10% del adeudo y 20% a 25% de lo recuperado), solo porcentaje de éxito y suscripción mensual. En Mejía Luna trabajamos con una suscripción mensual que usted puede pausar o cancelar, y le presentamos el costo completo antes de iniciar. Solicite su cotización en Contacto. Con cualquier despacho, pregunte qué gastos no incluye el honorario: notificaciones, corresponsales, peritos y copias."
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Inicio",
+          "item": "https://mejialuna.mx/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Cobranza para empresas",
+          "item": "https://mejialuna.mx/cobranza/"
         }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Puedo cobrar una deuda si no tengo contrato firmado?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí. Sin contrato ni pagaré, la vía normal es el juicio oral mercantil. Las facturas por sí solas son un indicio de la relación comercial, así que conviene acompañarlas con órdenes de compra, evidencias de entrega, correos y conversaciones de WhatsApp donde el cliente reconozca el saldo."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Cuánto tiempo tengo para cobrar un pagaré?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Para cobrarlo por la vía ejecutiva mercantil, que permite embargar desde el inicio, tiene 3 años desde su vencimiento. Después de ese plazo todavía puede haber otras vías mercantiles, pero son más lentas y ya no tienen el embargo inmediato. No espere a acercarse al límite."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Se puede embargar al deudor antes del juicio?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí, con un embargo precautorio. Permite congelar cuentas bancarias, inventario, inmuebles y cuentas por cobrar del deudor antes de que termine el juicio, sin avisarle. El juez pide probar la deuda con documentos y que usted exhiba una garantía de aproximadamente el 5% del adeudo, que solo se recupera si gana el juicio."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Qué diferencia hay entre un despacho de cobranza y un abogado litigante?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Muchos despachos de cobranza solo hacen gestión extrajudicial: llamadas, cartas y visitas. Otros solo hacen cobranza judicial. En Mejía Luna combinamos ambas para que usted recupere su dinero lo antes posible."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Qué pasa si mi deudor está en otro Estado de la República?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "El juicio se lleva donde lo indique la cláusula de jurisdicción de su contrato o, si no la hay, donde corresponda conforme al Código de Comercio, normalmente el domicilio del deudor. No necesita contratar un abogado en ese estado: litigamos desde la Ciudad de México con apoyo de corresponsales locales."
-        }
-      },
-      {
-        "@type": "Question",
-        "name": "¿Debo aceptar un abono parcial del deudor?",
-        "acceptedAnswer": {
-          "@type": "Answer",
-          "text": "Sí, nunca rechace un pago. Recibir un abono no le quita derechos y además funciona como reconocimiento del adeudo. Documente a qué facturas se aplica y no detenga las acciones legales hasta que el capital esté liquidado."
-        }
-      }
-    ]
-  },
-  {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      {
-        "@type": "ListItem",
-        "position": 1,
-        "name": "Inicio",
-        "item": "https://mejialuna.mx/"
-      },
-      {
-        "@type": "ListItem",
-        "position": 2,
-        "name": "Cobranza para empresas",
-        "item": "https://mejialuna.mx/cobranza/"
-      }
-    ]
-  }
-]
+      ]
+    }
+  ]
+}
   </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
