@@ -141,6 +141,9 @@ img { display: block; max-width: 100%; }
 .nav__dropdown:hover .nav__dropdown-menu,
 .nav__dropdown:focus-within .nav__dropdown-menu,
 .nav__dropdown.open .nav__dropdown-menu { display: block; }
+.nav__dropdown-menu::before {
+  content: ''; position: absolute; left: 0; right: 0; top: -18px; height: 18px;
+}
 .nav__dropdown-menu li a {
   display: block; padding: 11px 22px;
   font-size: 10px; letter-spacing: 0.16em;
