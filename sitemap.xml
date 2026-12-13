@@ -58,14 +58,14 @@
   </url>
   <url>
     <loc>https://mejialuna.mx/la-firma/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/la-firma/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/our-firm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/la-firma/" />
   </url>
   <url>
     <loc>https://mejialuna.mx/en/our-firm/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="es-MX" href="https://mejialuna.mx/la-firma/" />
     <xhtml:link rel="alternate" hreflang="en-US" href="https://mejialuna.mx/en/our-firm/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mejialuna.mx/la-firma/" />
@@ -114,7 +114,11 @@
   </url>
   <url>
     <loc>https://mejialuna.mx/cobranza/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
+  </url>
+  <url>
+    <loc>https://mejialuna.mx/cobranza-extrajudicial/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://mejialuna.mx/embargo-precautorio/</loc>
