@@ -965,6 +965,7 @@ img { display: block; max-width: 100%; }
   font-weight: 300; line-height: 1; color: var(--white); margin: 0;
 }
 .mv-editorial__h2 em { color: var(--gold); font-style: italic; }
+.mv-editorial__h2--long { font-size: clamp(30px, 4.2vw, 54px); line-height: 1.2; max-width: 980px; margin-left: auto; margin-right: auto; }
 .mv-editorial__body { padding: clamp(48px, 6vw, 80px) 0; }
 .mv-editorial__row {
   display: flex; align-items: flex-start; gap: 0;
