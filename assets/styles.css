@@ -704,7 +704,7 @@ img { display: block; max-width: 100%; }
 .cta-banner::before {
   content: '';
   position: absolute; inset: 0;
-  background: rgba(80,11,14,0.72);
+  background: rgba(0,0,0,0.45);
 }
 .cta-banner .container { position: relative; z-index: 1; }
 .cta-banner__inner {
@@ -1103,3 +1103,11 @@ img { display: block; max-width: 100%; }
 .cookie-banner__btn:hover, .cookie-banner__btn:focus-visible { background: var(--gold); color: var(--dark); border-color: var(--gold); }
 .footer__cookies { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 @media (max-width: 560px) { .cookie-banner__actions { width: 100%; } .cookie-banner__btn { flex: 1 1 0; } }
+
+/* Contacto: primera consulta */
+.contact-steps { counter-reset: paso; list-style: none; padding: 0; margin: 0 0 40px; max-width: 760px; }
+.contact-steps li { counter-increment: paso; position: relative; padding-left: 52px; margin-bottom: 22px; font-size: 16px; line-height: 1.7; color: var(--text, #333); }
+.contact-steps li::before { content: counter(paso, decimal-leading-zero); position: absolute; left: 0; top: 0; font: 600 13px/1.9 var(--font-sans); letter-spacing: .14em; color: var(--gold); border-top: 1px solid var(--gold); padding-top: 2px; }
+.contact-sub { font-family: var(--font-serif, Georgia, serif); font-size: 22px; font-weight: 400; margin: 8px 0 16px; color: var(--dark); }
+.contact-list { margin: 0 0 36px; padding-left: 20px; max-width: 760px; }
+.contact-list li { font-size: 16px; line-height: 1.7; margin-bottom: 8px; color: var(--text, #333); }
