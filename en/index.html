@@ -70,7 +70,7 @@
   <!-- Calendly CSS -->
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet" />
 
-  <link rel="stylesheet" href="/assets/styles.css?v=20261213b" />
+  <link rel="stylesheet" href="/assets/styles.css?v=20261216a" />
   <link rel="stylesheet" href="/assets/home.css?v=12" />
 </head>
 <body>
@@ -475,7 +475,7 @@
             </li>
             <li class="agenda-contact__item">
               <svg class="agenda-contact__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="1"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/><line x1="12" y1="12" x2="12" y2="17"/><line x1="9.5" y1="14.5" x2="14.5" y2="14.5"/></svg>
-              <address style="font-style:normal;">Av. Cordillera de los Andes 210,<br>Lomas de Chapultepec,<br>11000 Mexico City, Mexico</address>
+              <address style="font-style:normal;"><a href="https://maps.app.goo.gl/dMHAnfXL659mYEbG9" target="_blank" rel="noopener" class="nap-map" title="Ver en Google Maps">Av. Cordillera de los Andes 210,<br>Lomas de Chapultepec,<br>11000 Mexico City, Mexico</a></address>
             </li>
           </ul>
           <div class="agenda-hours">
@@ -530,9 +530,9 @@
           </a>
           <p class="footer__tagline">A law firm focused on commercial and criminal litigation.</p>
           <p class="footer__nap">
-            Av. Cordillera de los Andes 210, PH2<br>
+            <a href="https://maps.app.goo.gl/dMHAnfXL659mYEbG9" target="_blank" rel="noopener" class="nap-map" title="Ver en Google Maps">Av. Cordillera de los Andes 210, PH2<br>
             Lomas de Chapultepec III Sección<br>
-            Miguel Hidalgo, 11000 Mexico City, Mexico<br>
+            Miguel Hidalgo, 11000 Mexico City, Mexico</a><br>
             <a href="tel:+525648527428">+52 56 4852 7428</a> &middot; <a href="#" data-mail="1">r<!-- -->@<!-- -->mejialuna.mx</a>
           </p>
         </div>
@@ -585,7 +585,7 @@
         var parent = this.parentElement;
         var isOpen = parent.classList.contains('open');
         document.querySelectorAll('.nav__dropdown').forEach(function(d) { d.classList.remove('open'); });
-        if (!isOpen) { e.preventDefault(); parent.classList.add('open'); }
+        e.preventDefault(); if (!isOpen) { parent.classList.add('open'); }
       });
     });
     document.addEventListener('click', function(e) {
