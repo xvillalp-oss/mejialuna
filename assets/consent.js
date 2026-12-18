@@ -1,7 +1,7 @@
 /* Aviso de cookies con Aceptar y Rechazar, y consentimiento tácito (art. 7 LFPDPPP).
-   - Primera página sin decisión: Clarity y HubSpot cargan sin cookies.
+   - Primera página sin decisión: Clarity, HubSpot y Google Analytics cargan sin cookies.
    - Si la persona sigue navegando (desplaza la página, hace clic fuera del aviso o abre otra página)
-     sin rechazar, se registra consentimiento tácito y ambas herramientas usan sus cookies;
+     sin rechazar, se registra consentimiento tácito y las tres herramientas usan sus cookies;
      HubSpot usa además la IP para identificar la empresa.
    - Rechazar apaga las cookies (y borra las de HubSpot). Aceptar las confirma.
    - El aviso sigue visible hasta que la persona elige, y se reabre desde "Preferencias de cookies" en el pie. */
@@ -10,6 +10,7 @@
   var SEEN = 'ml_cookie_seen';              // sessionStorage: ya vio el aviso en esta visita
   var CLARITY_ID = 'zpf521yhf1';
   var HUBSPOT_ID = '50779185';
+  var GA_ID = 'G-9LM7F055WV';               // misma propiedad que el funnel de go.mejialuna.mx
   var en = (document.documentElement.lang || '').toLowerCase().indexOf('en') === 0;
   var T = en ? {
     text: 'We use cookies to improve your experience and to learn which companies visit the site. If you keep browsing, we take it that you accept them. You can reject them here or change your choice at any time from the page footer.',
@@ -31,6 +32,7 @@
   function allowed(v) { return v === 'granted' || v === 'tacit'; }
   function signal(ok, wasOk) {
     window.clarity('consentv2', { ad_Storage: 'denied', analytics_Storage: ok ? 'granted' : 'denied' });
+    window.gtag('consent', 'update', { analytics_storage: ok ? 'granted' : 'denied' });
     window._hsp = window._hsp || [];
     if (wasOk && !ok) window._hsp.push(['revokeCookieConsent']);
     window._hsp.push(['setHubSpotConsent', { analytics: ok, functionality: ok, advertisement: false }]);
@@ -40,6 +42,21 @@
 
   // Segunda página de la visita sin haber elegido: eso ya es seguir navegando.
   if (read() === null && seenBefore()) save('tacit');
+
+  // Google Analytics 4 (modo de consentimiento): sin cookies hasta que hay consentimiento; nunca publicidad.
+  window.dataLayer = window.dataLayer || [];
+  window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+  window.gtag('consent', 'default', {
+    analytics_storage: allowed(read()) ? 'granted' : 'denied',
+    ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
+  });
+  window.gtag('js', new Date());
+  window.gtag('config', GA_ID);
+  (function (d) {
+    var t = d.createElement('script');
+    t.async = true; t.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
+    d.head.appendChild(t);
+  })(document);
 
   // Clarity: se carga siempre y recibe de inmediato la decisión vigente.
   (function (c, l, a, r, i, t, y) {
