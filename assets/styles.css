@@ -489,6 +489,8 @@ img { display: block; max-width: 100%; }
 
 /* ── Nosotros / About ──────────────────────────── */
 .nosotros { padding: var(--section-py) 0; background: var(--off); }
+.nosotros__award { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(201,168,106,.45); font-size: 14px; line-height: 1.6; color: var(--dark); }
+.nosotros__award-label { display: block; font-size: 11px; letter-spacing: .18em; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; font-weight: 600; }
 .nosotros__grid {
   display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center;
 }
