@@ -1,4 +1,4 @@
-/* Mejía Luna – script compartido (v1.9)
+/* Mejía Luna – script compartido (v1.43)
    1) Video del encabezado: solo se descarga en pantallas de más de 768 px y sin "ahorro de datos".
       En celular se queda la imagen fija (poster).
    2) Visitas desde IA: marca en Microsoft Clarity las sesiones que llegan desde ChatGPT, Perplexity,
@@ -31,4 +31,34 @@
       window.clarity('event', 'ai_visit');
     }
   } catch (e) {}
+})();
+
+/* 3) Calendly (v1.43): el calendario incrustado se descarga solo cuando el visitante se acerca
+      a esa sección (600 px antes), no al abrir la página. Mejora la interactividad. */
+(function () {
+  var box = document.querySelector('.calendly-inline-widget');
+  if (!box) return;
+  var done = false;
+  function load() {
+    if (done) return; done = true;
+    var css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = 'https://assets.calendly.com/assets/external/widget.css';
+    document.head.appendChild(css);
+    var s = document.createElement('script');
+    s.src = 'https://assets.calendly.com/assets/external/widget.js'; s.async = true;
+    s.onload = function () {
+      setTimeout(function () {
+        if (!box.querySelector('iframe') && window.Calendly && Calendly.initInlineWidget) {
+          Calendly.initInlineWidget({ url: box.getAttribute('data-url'), parentElement: box });
+        }
+      }, 50);
+    };
+    document.body.appendChild(s);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); }
+    }, { rootMargin: '600px 0px' });
+    io.observe(box);
+  } else { load(); }
 })();
